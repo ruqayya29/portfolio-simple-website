@@ -1,6 +1,8 @@
-# portfolio-simple-website
+# My Portfolio Website
 
 This is my personal portfolio website developed using HTML5 and CSS3 to showcase my foundational skills in web development and simple user interface design.
+
+## Pages
 
 The website currently consists of two main sections:
 
