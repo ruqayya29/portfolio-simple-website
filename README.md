@@ -18,5 +18,5 @@ CSS3
 
 ## How to view
 You can view my portfolio website here:  
-👉 https://yourusername.github.io/repository-name/
+👉 https://ruqayya29.github.io/portfolio-simple-website/
 
